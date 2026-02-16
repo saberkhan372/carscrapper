@@ -1,0 +1,18 @@
+{
+  "filters": {
+    "min_price": null,
+    "max_price": null,
+    "min_mileage": null,
+    "max_mileage": null
+  },
+  "scraper": {
+    "max_pages": 10,
+    "headless": true,
+    "page_load_timeout": 30,
+    "delay_between_pages": 3
+  },
+  "output": {
+    "formats": ["console", "csv", "json"],
+    "directory": "output"
+  }
+}
